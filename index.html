@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annabel | Web Developer</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #f5f3ff;
+      background: #171522;
+      line-height: 1.6;
+    }
+
+    header, main, footer {
+      width: min(900px, 90%);
+      margin: auto;
+    }
+
+    header {
+      padding: 28px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    a { color: #c8a8ff; }
+
+    nav a {
+      margin-left: 18px;
+      text-decoration: none;
+    }
+
+    .intro { padding: 90px 0 65px; }
+
+    .intro p:first-child { color: #c8a8ff; }
+
+    h1 {
+      font-size: clamp(2.5rem, 7vw, 4.5rem);
+      line-height: 1.1;
+      margin: 10px 0;
+    }
+
+    h2 { margin-top: 45px; }
+
+    .card {
+      background: #242132;
+      border: 1px solid #39344c;
+      border-radius: 16px;
+      padding: 24px;
+      margin: 18px 0;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      background: #c8a8ff;
+      color: #171522;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      padding: 35px 0;
+      color: #bcb8ca;
+    }
+
+    @media (max-width: 600px) {
+      header { align-items: flex-start; gap: 12px; flex-direction: column; }
+      nav a { margin: 0 14px 0 0; }
+      .intro { padding-top: 55px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Annabel</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p>ASPIRING WEB DEVELOPER</p>
+      <h1>Hello, I’m Annabel.</h1>
+      <p>I’m learning to build useful websites and apps. This portfolio shows what I’m working on.</p>
+      <a class="button" href="#projects">See my project</a>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <div class="card">
+        <p>I’m a beginner web developer who enjoys learning by making real projects.</p>
+        <p>Tools I’m learning: HTML, CSS, JavaScript, Node.js, and SQLite.</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>My project</h2>
+      <div class="card">
+        <h3>Group 60 Ticketing App</h3>
+        <p>A ticketing app project for discovering events and booking tickets.</p>
+        <a class="button" href="https://group-60-dsa-project-production.up.railway.app/login" target="_blank" rel="noopener">
+          Open the app
+        </a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>Add a professional email address or LinkedIn link here when you’re ready.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Annabel</footer>
+</body>
+</html>
